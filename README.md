@@ -42,6 +42,26 @@ Desarrollador Full Stack certificado por **Coding Dojo** especializado en **Java
 
 ## 🚀 Proyectos Destacados
 
+###PYFIM
+**Plataforma web que digitaliza y simplifica el proceso de solicitud y evaluación de créditos para PYMES**, haciéndolo más ágil, seguro y 100% online.
+
+🚀 **Mi contribución:** Desarrollo Full Stack en equipo aplicando metodologías ágiles
+
+🛠 **Tecnologías implementadas:**
+- **Backend:** Java, Spring Boot, Spring Security, POSTGRESQL
+- **Frontend:** React, JavaScript, CSS3, HTML5
+- **Herramientas:** Git, GitHub, Postman, Trello
+- **Metodologías:** Scrum, Desarrollo Ágil, CI/CD
+
+🎯 **Características principales:**
+- Sistema de autenticación y autorización seguro
+- Gestión digital de solicitudes de crédito
+- Evaluación automatizada de riesgo crediticio
+- Dashboard administrativo y para usuarios
+- API RESTful para integraciones futuras
+
+---
+
 ### 🧠 AMINTEGRAL
 **Plataforma web para mejorar el acceso a la salud mental** en sectores vulnerables de Chile y América Latina.
 
